@@ -1,0 +1,303 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller de IA para Gerentes | Fideliza - Reach the Market</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Smooth scroll for anchor links */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm py-4 px-6 md:px-12 fixed w-full z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-700 rounded-lg p-2 hover:bg-indigo-50 transition duration-300">
+                Fideliza - Reach the Market
+            </a>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-6">
+                    <li><a href="#objetivo" class="text-gray-600 hover:text-indigo-700 font-medium transition duration-300 rounded-lg p-2 hover:bg-indigo-50">Objetivo</a></li>
+                    <li><a href="#aprenderan" class="text-gray-600 hover:text-indigo-700 font-medium transition duration-300 rounded-lg p-2 hover:bg-indigo-50">Lo que Aprenderán</a></li>
+                    <li><a href="#metodologia" class="text-gray-600 hover:text-indigo-700 font-medium transition duration-300 rounded-lg p-2 hover:bg-indigo-50">Metodología</a></li>
+                    <li><a href="#beneficios" class="text-gray-600 hover:text-indigo-700 font-medium transition duration-300 rounded-lg p-2 hover:bg-indigo-50">Beneficios</a></li>
+                    <li><a href="#contacto" class="text-gray-600 hover:text-indigo-700 font-medium transition duration-300 rounded-lg p-2 hover:bg-indigo-50">Contacto</a></li>
+                </ul>
+            </nav>
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button class="md:hidden text-gray-600 hover:text-indigo-700 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-r from-indigo-700 to-purple-600 text-white py-24 md:py-32 flex items-center justify-center min-h-screen-75">
+        <div class="max-w-4xl mx-auto text-center px-6 z-10">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6 animate-fade-in-up">
+                🚀 Transforma tu Liderazgo con <span class="text-yellow-300">Inteligencia Artificial</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-10 opacity-90 animate-fade-in-up delay-200">
+                Un taller práctico para que tus gerentes dominen la IA, optimizando procesos, mejorando la comunicación y tomando decisiones más inteligentes.
+            </p>
+            <a href="#contacto" class="inline-block bg-white text-indigo-700 font-bold py-4 px-8 rounded-full text-lg md:text-xl shadow-lg hover:bg-gray-100 hover:scale-105 transition duration-300 ease-in-out transform animate-fade-in-up delay-400">
+                ¡Impulsa a tu Equipo Ahora!
+            </a>
+        </div>
+        <!-- Background elements for visual appeal -->
+        <div class="absolute inset-0 bg-cover bg-center opacity-10" style="background-image: url('https://placehold.co/1920x1080/000000/FFFFFF?text=IA+Background');"></div>
+        <div class="absolute inset-0 bg-black opacity-30"></div>
+    </section>
+
+
+    <!-- Objetivo Section -->
+    <section id="objetivo" class="py-16 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-indigo-800 mb-12">🎯 Nuestro Objetivo: Gerentes Estratégicos con IA</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-gray-100 p-8 rounded-xl shadow-md hover:shadow-lg transition duration-300 transform hover:-translate-y-2">
+                    <div class="text-5xl mb-4">⏱️</div>
+                    <h3 class="text-xl font-semibold mb-3 text-indigo-700">Ahorro de Tiempo</h3>
+                    <p class="text-gray-700">Capacitar para el uso práctico de la IA, liberando tiempo valioso en tareas operativas.</p>
+                </div>
+                <div class="bg-gray-100 p-8 rounded-xl shadow-md hover:shadow-lg transition duration-300 transform hover:-translate-y-2">
+                    <div class="text-5xl mb-4">♟️</div>
+                    <h3 class="text-xl font-semibold mb-3 text-indigo-700">Enfoque Estratégico</h3>
+                    <p class="text-gray-700">Permitir que los gerentes adopten un enfoque más estratégico en su rol.</p>
+                </div>
+                <div class="bg-gray-100 p-8 rounded-xl shadow-md hover:shadow-lg transition duration-300 transform hover:-translate-y-2">
+                    <div class="text-5xl mb-4">🌐</div>
+                    <h3 class="text-xl font-semibold mb-3 text-indigo-700">Liderazgo Moderno</h3>
+                    <p class="text-gray-700">Liderar equipos con las herramientas más modernas y eficientes del mercado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Lo que Aprenderán Section -->
+    <section id="aprenderan" class="py-16 md:py-24 bg-indigo-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-indigo-800 text-center mb-12">🔑 Lo que tus Gerentes Dominarán con la IA</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md flex items-start space-x-4 hover:shadow-lg transition duration-300">
+                    <div class="text-3xl text-indigo-600 mt-1">🗣️</div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Prompting Efectivo</h3>
+                        <p class="text-gray-700">Aprenderán el arte de comunicarse con la IA para obtener respuestas precisas y resultados excepcionales.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md flex items-start space-x-4 hover:shadow-lg transition duration-300">
+                    <div class="text-3xl text-indigo-600 mt-1">💰</div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Ventas y Comercial</h3>
+                        <p class="text-gray-700">Revolucionarán la prospección, optimizarán el seguimiento y crearán propuestas persuasivas.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md flex items-start space-x-4 hover:shadow-lg transition duration-300">
+                    <div class="text-3xl text-indigo-600 mt-1">📣</div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Marketing y Comunicación</h3>
+                        <p class="text-gray-700">Generarán copys impactantes, planificarán calendarios eficientes y realizarán análisis de campañas profundos.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md flex items-start space-x-4 hover:shadow-lg transition duration-300">
+                    <div class="text-3xl text-indigo-600 mt-1">📊</div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Análisis y Operaciones</h3>
+                        <p class="text-gray-700">Transformarán datos complejos en resúmenes ejecutivos, identificarán tendencias y realizarán benchmarking.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md flex items-start space-x-4 hover:shadow-lg transition duration-300">
+                    <div class="text-3xl text-indigo-600 mt-1">🖼️</div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Herramientas Avanzadas</h3>
+                        <p class="text-gray-700">Explorarán el potencial de la IA para la generación de imágenes, presentaciones dinámicas y automatización.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Metodología Section -->
+    <section id="metodologia" class="py-16 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-indigo-800 mb-12">🛠️ Nuestra Metodología Inmersiva: Aprendizaje para el Impacto Real</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                <div class="text-left space-y-6">
+                    <div class="flex items-center space-x-4">
+                        <div class="text-4xl text-indigo-600">💡</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900">70% Práctica, 30% Teoría</h3>
+                            <p class="text-gray-700">Un enfoque hands-on que garantiza la aplicación inmediata de los conocimientos.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="text-4xl text-indigo-600">📋</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900">Ejercicios Aplicados</h3>
+                            <p class="text-gray-700">Casos reales de tu empresa serán el lienzo para la práctica, asegurando relevancia y resultados tangibles.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="text-4xl text-indigo-600">🤝</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900">Aprendizaje Colaborativo</h3>
+                            <p class="text-gray-700">Combinamos el trabajo individual con dinámicas grupales para maximizar el intercambio de ideas.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="text-4xl text-indigo-600">📚</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900">Guía Práctica de Prompts</h3>
+                            <p class="text-gray-700">Cada participante recibirá una guía completa como entregable final, una herramienta invaluable.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <img src="https://placehold.co/500x350/E0E7FF/4338CA?text=Metodología+Práctica" alt="Imagen de metodología práctica" class="rounded-xl shadow-lg w-full max-w-md">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Agenda Section -->
+    <section class="py-16 md:py-24 bg-indigo-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-indigo-800 text-center mb-12">📅 Agenda Ejecutiva: 6 Horas de Transformación</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-3 text-indigo-700">Módulo 1: Introducción Estratégica</h3>
+                    <p class="text-gray-700">La IA y su impacto en el liderazgo empresarial y la toma de decisiones.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-3 text-indigo-700">Módulo 2: El Arte del Prompting</h3>
+                    <p class="text-gray-700">Desbloqueando el potencial de la comunicación efectiva con la IA.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-3 text-indigo-700">Módulo 3: IA en Ventas y Comercial</h3>
+                    <p class="text-gray-700">Impulsando el crecimiento y la eficiencia en el ciclo de ventas.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-3 text-indigo-700">Módulo 4: IA en Marketing y Comunicación</h3>
+                    <p class="text-gray-700">Creando mensajes que resuenan y campañas que convierten audiencias.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-3 text-indigo-700">Módulo 5: IA en Análisis y Operaciones</h3>
+                    <p class="text-gray-700">Tomando decisiones inteligentes y optimizando flujos de trabajo.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-3 text-indigo-700">Módulo 6: Casos Avanzados, Ética y Plan de Acción</h3>
+                    <p class="text-gray-700">Integrando la IA de forma responsable y sostenible en la empresa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Beneficios Section -->
+    <section id="beneficios" class="py-16 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-indigo-800 mb-12">✅ Beneficios Tangibles para tu Empresa</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="p-6 rounded-xl bg-green-50 shadow-md hover:shadow-lg transition duration-300 transform hover:scale-105">
+                    <div class="text-5xl mb-4 text-green-600">⬇️</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Eficiencia Operativa</h3>
+                    <p class="text-gray-700">Reducción drástica de tiempo y recursos en tareas rutinarias.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-green-50 shadow-md hover:shadow-lg transition duration-300 transform hover:scale-105">
+                    <div class="text-5xl mb-4 text-green-600">🚀</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Liderazgo Estratégico</h3>
+                    <p class="text-gray-700">Gerentes más eficientes, enfocados en la visión y decisiones clave.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-green-50 shadow-md hover:shadow-lg transition duration-300 transform hover:scale-105">
+                    <div class="text-5xl mb-4 text-green-600">📈</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Comunicación Superior</h3>
+                    <p class="text-gray-700">Mejor análisis y comunicación en cada área, fomentando la colaboración.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-green-50 shadow-md hover:shadow-lg transition duration-300 transform hover:scale-105">
+                    <div class="text-5xl mb-4 text-green-600">💡</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Cultura Innovadora</h3>
+                    <p class="text-gray-700">Una empresa que abraza la innovación, manteniéndose competitiva.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Modalidad Section -->
+    <section class="py-16 md:py-24 bg-indigo-50">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-indigo-800 mb-12">📍 Detalles del Taller: Flexibilidad y Enfoque</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <div class="text-5xl mb-4 text-indigo-600">💻</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Modalidad Flexible</h3>
+                    <p class="text-gray-700">Presencial en tus instalaciones o Virtual en Vivo, adaptado a tus necesidades.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <div class="text-5xl mb-4 text-indigo-600">⏰</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Duración Óptima</h3>
+                    <p class="text-gray-700">6 horas intensivas (una jornada completa) para maximizar el aprendizaje.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <div class="text-5xl mb-4 text-indigo-600">👥</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Tamaño de Grupo Ideal</h3>
+                    <p class="text-gray-700">Recomendado para 10 a 20 participantes, asegurando una interacción de calidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Call to Action Section -->
+    <section id="contacto" class="bg-gradient-to-r from-indigo-700 to-purple-600 text-white py-20 md:py-28 text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl md:text-5xl font-extrabold mb-8 leading-tight">
+                ¡No te quedes atrás!
+            </h2>
+            <p class="text-xl md:text-2xl mb-12 opacity-90">
+                Convierte a tus gerentes en los líderes que tu empresa necesita para dominar la era de la IA.
+            </p>
+            <a href="mailto:info@fideliza.com?subject=Consulta%20Taller%20IA%20para%20Gerentes" class="inline-block bg-white text-indigo-700 font-bold py-4 px-10 rounded-full text-xl md:text-2xl shadow-lg hover:bg-gray-100 hover:scale-105 transition duration-300 ease-in-out transform">
+                Solicita una Propuesta Personalizada
+            </a>
+        </div>
+    </section>
+
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-900 text-gray-300 py-10 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto text-center md:flex md:justify-between md:items-center">
+            <div class="mb-6 md:mb-0">
+                <h3 class="text-xl font-bold text-white mb-2">Fideliza - Reach the Market</h3>
+                <p>&copy; 2025 Todos los derechos reservados.</p>
+            </div>
+            <div class="space-y-2 md:space-y-0 md:space-x-8">
+                <p>Email: <a href="mailto:info@fideliza.com" class="hover:text-white transition duration-300">info@fideliza.com</a></p>
+                <p>Teléfono: <a href="tel:+1234567890" class="hover:text-white transition duration-300">+1 (234) 567-890</a></p>
+                <p>Dirección: Tu Calle, Tu Ciudad, Tu País</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+</html>
